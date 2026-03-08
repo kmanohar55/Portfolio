@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>K Manohar Portfolio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+font-family:'Segoe UI',Tahoma,sans-serif;
+background:linear-gradient(135deg,#a8e6cf,#dcedc1);
+color:#333;
+}
+
+header{
+background:rgba(44,62,80,0.85);
+color:#fff;
+padding:60px 20px;
+text-align:center;
+border-radius:0 0 30px 30px;
+}
+
+header h1{font-size:2.5rem;margin-bottom:10px;}
+header p{font-size:1.2rem;}
+
+nav{
+background:rgba(52,73,94,0.85);
+padding:10px;
+text-align:center;
+margin-bottom:40px;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{color:#f39c12;}
+
+section{
+padding:50px 20px;
+max-width:900px;
+margin:auto;
+}
+
+section h2{
+margin-bottom:20px;
+color:#2c3e50;
+border-bottom:2px solid #ddd;
+display:inline-block;
+padding-bottom:5px;
+}
+
+/* Skills */
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+gap:15px;
+}
+
+.skill-card{
+background:#f39c12;
+color:white;
+padding:12px;
+border-radius:10px;
+text-align:center;
+font-weight:bold;
+}
+
+.skill-card i{
+font-size:1.5rem;
+margin-bottom:6px;
+}
+
+/* Project */
+
+.project{
+background:white;
+padding:20px;
+margin-bottom:20px;
+border-radius:8px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.project a{color:#2980b9;text-decoration:none;}
+
+/* Education */
+
+.edu-card{
+display:flex;
+align-items:center;
+background:#f4f6f7;
+margin:15px 0;
+padding:15px 20px;
+border-radius:8px;
+}
+
+.edu-card i{
+font-size:2rem;
+margin-right:15px;
+color:#f39c12;
+}
+
+footer{
+background:rgba(44,62,80,0.85);
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>K Manohar</h1>
+<p>Frontend Developer | CSE (AI & ML) Student</p>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+<a href="#resume">Resume</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<h2>About Me</h2>
+<p>
+Hello! I am Manohar from Dharmavaram, Andhra Pradesh.  
+I am currently pursuing B.Tech in Computer Science Engineering (AI & ML).  
+I am interested in frontend development and building responsive web applications using HTML, CSS, JavaScript and React.js.
+</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="skills-grid">
+
+<div class="skill-card"><i class="fa-brands fa-html5"></i>HTML</div>
+<div class="skill-card"><i class="fa-brands fa-css3-alt"></i>CSS</div>
+<div class="skill-card"><i class="fa-brands fa-js"></i>JavaScript</div>
+<div class="skill-card"><i class="fa-brands fa-react"></i>React.js</div>
+<div class="skill-card"><i class="fa-brands fa-python"></i>Python</div>
+<div class="skill-card"><i class="fa-solid fa-database"></i>MySQL</div>
+<div class="skill-card"><i class="fa-brands fa-git-alt"></i>Git</div>
+<div class="skill-card"><i class="fa-brands fa-github"></i>GitHub</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+
+<div class="project">
+<h3>Startup Funding and Investment Analysis</h3>
+<p>
+Developed a Python project to analyze startup funding data and identify investment trends using datasets.
+</p>
+</div>
+
+</section>
+
+<section id="education">
+<h2>Education</h2>
+
+<div class="edu-card">
+<i class="fa-solid fa-graduation-cap"></i>
+<div>
+<h3>B.Tech – Computer Science Engineering (AI & ML)</h3>
+<p>Sri Venkateswara College of Engineering and Technology</p>
+<p>Expected Graduation: 2026</p>
+</div>
+</div>
+
+<div class="edu-card">
+<i class="fa-solid fa-book-open"></i>
+<div>
+<h3>Diploma – Electronics and Communication Engineering</h3>
+<p>Government Polytechnic Dharmavaram</p>
+<p>Completed: 2023</p>
+</div>
+</div>
+
+</section>
+
+<section id="resume">
+<h2>Resume</h2>
+<p>You can view my resume below.</p>
+
+<a href="manohar_resume.pdf" target="_blank">View Resume</a>
+
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+
+<p><i class="fa-solid fa-envelope"></i> pandyamanohar9@gmail.com</p>
+<p><i class="fa-brands fa-linkedin"></i> Add your LinkedIn link</p>
+<p><i class="fa-brands fa-github"></i> Add your GitHub link</p>
+
+</section>
+
+<footer>
+<p>© 2026 K Manohar | Portfolio</p>
+</footer>
+
+</body>
+</html>
